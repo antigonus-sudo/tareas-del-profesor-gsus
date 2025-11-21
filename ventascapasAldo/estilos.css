@@ -1,0 +1,84 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #4a4a8c;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #4a4a8c;
+    color: #fff;
+}
+
+tr:nth-child(even){
+    background-color: #f9f9f9;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: #4a4a8c;
+    color: white;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #6c6cce;
+}
+
+.btn-mod {
+    background-color: #f0ad4e;
+}
+
+.btn-mod:hover {
+    background-color: #f7c471;
+}
+
+.btn-del {
+    background-color: #d9534f;
+}
+
+.btn-del:hover {
+    background-color: #e67874;
+}
+
+input[type="text"] {
+    padding: 8px;
+    margin: 5px 0;
+    width: calc(50% - 10px);
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+    cursor: pointer;
+}
